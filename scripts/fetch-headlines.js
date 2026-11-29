@@ -20,24 +20,35 @@ async function fetchHeadlines() {
   const now = new Date();
   const today = `${now.getUTCFullYear()}-${String(now.getUTCMonth() + 1).padStart(2, '0')}-${String(now.getUTCDate()).padStart(2, '0')}`;
   const cutoff = new Date(now.getTime() - 24 * 60 * 60 * 1000); // 24 hours ago
+  // Sources that barely publish on weekends/holidays (e.g. Semafor) fall back to this wider
+  // window rather than contributing nothing.
+  const fallbackCutoff = new Date(now.getTime() - 72 * 60 * 60 * 1000);
   const results = [];
 
   for (const source of FEEDS) {
     try {
       const feed = await parser.parseURL(source.url);
-      // Filter to items published in the last 24 hours
-      const recent = feed.items.filter(item => {
-        // rss-parser normalises dates into isoDate; fall back to raw pubDate
+      // rss-parser normalises dates into isoDate; fall back to raw pubDate.
+      // Missing or unparseable dates get the benefit of the doubt: kept, and sorted as newest.
+      const dated = feed.items.map(item => {
         const raw = item.isoDate || item.pubDate;
         const pub = raw ? new Date(raw) : null;
-        // Keep items with missing or unparseable dates (benefit of the doubt)
-        return !pub || isNaN(pub.getTime()) || pub >= cutoff;
+        return { item, time: pub && !isNaN(pub.getTime()) ? pub.getTime() : Infinity };
       });
-      const headlines = recent
-        .map(item => (item.title || '').trim())
+      // Not every feed is in date order, so sort newest first before taking the top three
+      dated.sort((a, b) => b.time - a.time);
+      const pick = since => dated
+        .filter(d => d.time >= since.getTime())
+        .map(d => (d.item.title || '').trim())
         .map(t => source.titleSuffix && t.endsWith(source.titleSuffix) ? t.slice(0, -source.titleSuffix.length) : t)
         .filter(t => t.length > 0 && !(source.exclude && source.exclude.test(t)))
         .slice(0, 3);
+      let headlines = pick(cutoff);
+      const recent = dated.filter(d => d.time >= cutoff.getTime());
+      if (headlines.length === 0) {
+        headlines = pick(fallbackCutoff);
+        if (headlines.length > 0) console.log(`  … ${source.name}: nothing in 24h, using last 72h`);
+      }
       results.push({
         source: source.name,
         headlines,
