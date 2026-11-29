@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-29",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout",
+        "Mover’s Remorse: Conservatives Rethink Leaving California for Texas",
+        "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": []
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "The Blue Goo Causing Flight School Planes to Lose Power in Midair",
+        "Automakers Poured Billions Into EVs. Now They’re Racing to Build Hybrids.",
+        "A Young Professional’s Guide to Getting on the Credit-Card Points Ladder"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Swaying piers, clinking glasses and spooked fish: How the South Bay rode out Saturday’s quake",
+        "A magnitude 5 earthquake rattles Southern California, followed by 4.5 aftershock",
+        "Universal Studios Hollywood lower lot floods after pipe burst, unrelated to earthquake"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "5 ways states could expand voting access after Democrats' election gains",
+        "Spaniards vote in contentious election that could see far-right gains",
+        "Beach Boys co-founder Mike Love dies aged 85"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+        "Voters delivered a rebuke. But Trump is sticking to his agenda",
+        "Rivers overflow in Peru and Ecuador as a powerful El Ni&ntilde;o drenches the region"
+      ]
+    }
+  ]
+}
