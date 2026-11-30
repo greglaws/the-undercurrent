@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-30",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina",
+        "Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here’s What to Know.",
+        "With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Critics of big business plan statehouse push",
+        "Republicans face December hemp fight",
+        "Trump officials wary of Israel’s next steps in Iran"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Condé Nast Owner Near $2.7 Billion Deal for Cruise Operator Lindblad",
+        "The Future of Work Is Flat, According to ServiceNow’s CEO",
+        "Xi Jinping’s Tightening Grip Immobilizes China’s Government"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Older Californians face criticism for staying in their homes. Here's why it's so hard to leave",
+        "Despite missing Big Ten title game, USC to retain embattled coach Lincoln Riley",
+        "DJ Uiagalelei struggles in his first start as Chargers lose to Patriots, fall to 1-10"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Could today's AI data centers become tomorrow's abandoned eyesores?",
+        "Can Duterte's 'drug war' trial restore faith in international justice?",
+        "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "This Colorado Republican sees himself as 'low drama' and hard-working. It might have saved his job",
+        "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C.",
+        "The International Criminal Court came up short in vetting judicial candidates, AP reporting finds"
+      ]
+    }
+  ]
+}
