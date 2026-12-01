@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-01",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "This Is What Republicans Should Stand For",
+        "Schumer Faces Van Hollen in Fight for Senate Majority Leader",
+        "My Favorite Novel About A.I. Isn’t Really About A.I."
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Witkoff, Kushner face Congress",
+        "What to expect from Huang's closed-door testimony",
+        "Trump serious about Nvidia stake as White House monitors Huang"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "NIO’s Loss Narrows as Margin Improves",
+        "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
+        "XPeng Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Southern California's storm forecast keeps getting worse: Why officials are so worried",
+        "Storm spurs closures of campuses, theme park, museums, more: What's closed Tuesday",
+        "Luka Doncic and Lakers can't match Rockets' fourth-quarter surge in loss"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+        "How the Trump administration is using a post-9/11 counterterrorism tool at home",
+        "Senate Democrats to pick between Schumer and Van Hollen for their majority leader"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "RFK Jr. names ally and MAHA supporter Dr. Sara Brenner as temporary head of FDA",
+        "Spain's election results reflect Europe's growing shift to the right",
+        "Anthropic delays the training of its latest AI model over safety concerns"
+      ]
+    }
+  ]
+}
