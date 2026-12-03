@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-03",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+        "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
+        "I’m Warren Buffett’s Son. How Much Does One Person Need?"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "RNC warns exodus of male voters poses ‘significant challenge’ for Republicans",
+        "Democrats inch closer to committee term limits",
+        "Lutnick to testify publicly on AI chips after Republican backlash"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Chinese EV Maker BYD to Begin Production at Hungarian Plant Next Year",
+        "The CFO Who Restored AT&T’s Credibility on Wall Street",
+        "Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced to Meet AI Demand"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Netflix's new ‘Pride and Prejudice’ has plenty of period beauty but little romantic spark",
+        "LAFD rebukes L.A. River rafter after rescue effort amid storm, says investigation underway",
+        "Luka Doncic's triple-double helps Lakers defeat the Pelicans"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+        "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+        "'Crazy' November record heat hit levels not expected until the 2030s"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "ICE 'weakened officer readiness' by sharply cutting training for hiring spree, watchdog finds",
+        "Xi and Kim agree to deepen cooperation between China and North Korea",
+        "'Willful blindness': Lawmakers accuse Huang of not taking national security seriously"
+      ]
+    }
+  ]
+}
