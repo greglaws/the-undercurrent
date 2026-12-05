@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Jesse Eisenberg Is Trying to Be Good, but Fame Keeps Getting in the Way",
+        "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
+        "Military’s Firing Squad Follows a Contentious Period of Executions in U.S."
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Nvidia delays quarterly filing and signals expanded Wachtell probe",
+        "Tillis: Trump GAO nomination a ‘tactical nuclear weapon’",
+        "Key Senate chair quiet on Nvidia controversy"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "The JPMorgan Sexual Assault Lawsuit Is Having One Problem After Another",
+        "Inside Ford’s Quest to Fix Its Terrible Quality Control Issues",
+        "Eight New Things We Learned From the Jensen Huang Testimony Transcript"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Anti-immigrant crimes increased sharply in L.A. County last year",
+        "Swept away in an instant: Flash-flood, mudslide deaths highlight El Niño dangers ahead",
+        "Sea turtle spotted laying eggs on Torrance Beach in first for Los Angeles County"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+        "What an expert in good neighboring wishes you'd do for the folks next door",
+        "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "110 House members and 19 senators will not return to their seats in Congress next term",
+        "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
+        "Economy 'closer to 1920s' than we should be comfortable with, economist warns"
+      ]
+    }
+  ]
+}
