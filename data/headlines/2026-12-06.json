@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-06",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Schumer Will Retire in 2028, Ending a Nearly Half-Century Run",
+        "A Timeline of Chuck Schumer’s Long Political Career",
+        "Man Dies A Week After Subway Attack, Family Says"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Nvidia delays quarterly filing and signals expanded Wachtell probe",
+        "Tillis: Trump GAO nomination a ‘tactical nuclear weapon’",
+        "Key Senate chair quiet on Nvidia controversy"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
+        "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
+        "The Boss Behind the Ikon Ski Pass Bets There Is Still Room to Grow"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "El Niño's fury is hitting California with full force as most severe forecasts come true",
+        "Trent Perry leads No. 14 UCLA to thrilling overtime win against Gonzaga",
+        "Long Beach Poly's defense contains Chris Fields to win Division 1-A regional final"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+        "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+        "Fire breaks out in Chinese traffic tunnel, killing 26"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+        "Does this weed killer cause cancer? Answering questions on glyphosate after new scientific reports",
+        "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO"
+      ]
+    }
+  ]
+}
