@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-07",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Thomas H. Begay, Who Used Navajo to Help Win World War II, Dies at 101",
+        "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
+        "Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run."
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Beshear says Democrats can keep winning in red states",
+        "Congress faces crunch time for government funding",
+        "The right's favorite therapist says he didn't use AI to write columns. Media outlets are taking his word for it."
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Alphabet’s Wing Drone-Delivery Service Expands Partnership With DoorDash",
+        "Nvidia Raised Doubts but Bayer Shows Flat Structures Work",
+        "LG Energy Partly Resumes Production After Cyberattack"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Batten down the holiday decorations. Santa Ana winds bringing strong gusts to SoCal",
+        "At Bass sendoff, a heartfelt ode to decades of service and nods to L.A.'s enduring problems",
+        "Magnitude 3.2 aftershock rumbles off the South Bay coast"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "A public radio station had to say 'Gulf of America.' Its leader quit",
+        "A California lawmaker wants to stop AI from being used to write the state's laws",
+        "Inside the playbook of aggressive skincare stores, according to former employees"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Gambian President Adama Barrow secures third term",
+        "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says",
+        "GOP midterm losses mean new openings and risks for potential 2028 presidential candidates"
+      ]
+    }
+  ]
+}
