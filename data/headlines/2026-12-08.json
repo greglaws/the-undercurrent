@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-08",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+        "How The New York Times Covers Supreme Court Arguments",
+        "Amanda Seyfried Is Still Processing ‘You Can See Everything’"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Trump admin weighs more kratom regulation",
+        "Polling powers new AI agent populations",
+        "White House urges private sector to share cyber info"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "How CEOs Should Define Geopolitical Risk Now",
+        "Buffett’s Investments Traced the Rise and Fall of American Brands",
+        "Thyssenkrupp Shares Slip After Guidance Disappoints"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Man who witnesses said pushed burning car into gully and sparked massive Park fire is sentenced",
+        "AEG hires firm to audit struggling Galaxy's soccer operations",
+        "Buss family closing in on agreement to sell its Lakers stake to Joshua Kushner-led group"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "A Supreme Court case tests the limits of a state's power over voter registration",
+        "Inside one company's plans to mass-produce nuclear power",
+        "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Schumer says Democrats will launch new majority with bills on stock trading, healthcare and tariffs",
+        "How friendly fire brought down a U.S. fighter jet near the Strait of Hormuz",
+        "Eisenkot moves to form new Israeli government, but Netanyahu not giving up"
+      ]
+    }
+  ]
+}
