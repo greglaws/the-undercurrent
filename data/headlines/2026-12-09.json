@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
+        "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
+        "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Nigeria plans aviation hub to match continental rivals",
+        "Democrats say Trump administration hid deportation payments",
+        "Ocasio-Cortez was always a reluctant presidential hopeful"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "TUI Shares Surge on Higher Earnings Outlook Despite Rising Fuel Costs",
+        "SEB Appoints Jonas Ahlstrom as CEO",
+        "Spare Tires Are Disappearing From Cars. Too Bad Drivers Don’t Know It."
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Inside the fall of Roscoe’s House of Chicken ’n Waffles",
+        "DHS silent after video shows bystander kicking ICE agent in face during South L.A. clash",
+        "Azusa man who stabbed cheerleader ex-girlfriend to death before Christmas is sentenced"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Are you shopping for ACA health insurance? Tell us about your experience",
+        "As prices for new drugs soar, patients face tough choices",
+        "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia",
+        "Shamed for slow election results, California sped up vote counting this year. Here's how",
+        "House and Senate Republicans at odds over how to avoid government shutdown"
+      ]
+    }
+  ]
+}
