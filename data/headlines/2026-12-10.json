@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-10",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing",
+        "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout",
+        "Team Trump Has an Offer American Business Can’t Refuse"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Cotton moves to bolster US AI models over Chinese competitors",
+        "Huang heads to House Intelligence Committee for classified hearing",
+        "House and Senate locked in a funding staredown"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "The Fed’s New Headache: Cooling a Boom Without Triggering a Bust",
+        "Why Dan Schulman Says Playing to Win Is More Than a Slogan",
+        "French Broadcasters TF1, M6 Shares Climb on Plan to Revive Tie-Up"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Fire breaks out at Rick Caruso's Brentwood home",
+        "5-year-old son of late singer Aaron Carter will receive $850,000 wrongful death payout",
+        "Gabby Petito's parents bring wrongful death lawsuit to Utah Supreme Court"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "This California city already had a soda tax. Voters just agreed to double it",
+        "Morning news brief",
+        "What to know about Israel's new government"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Why the Fed raised interest rates despite White House pressure",
+        "Houthis strike central Riyadh with direct hit on Saudi landmark",
+        "News Wrap: Russian strikes target Ukrainian facilities producing drones and missile fuel"
+      ]
+    }
+  ]
+}
