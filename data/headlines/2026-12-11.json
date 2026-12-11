@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-11",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
+        "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
+        "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Africa's business is moving closer to the Gulf",
+        "John Kennedy for president? Republicans say he’s serious.",
+        "Lawmakers scrutinize export controls"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "The Newest Social-Media Side Hustle: Attacking Big Brands in Undisclosed Ads",
+        "The Art of ‘Scaling Good Judgment’",
+        "What Past CEO Scandals Say About Nvidia’s Future"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "As El Niño intensifies, these iconic California piers are living on borrowed time",
+        "Lakers blow 18-point lead, lose to Utah on Keyonte George's buzzer-beating three",
+        "Authorities give chase on I-10 after driver threatens passengers. 1 found dead in vehicle"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Life-changing advice from NPR's most popular self-help stories of 2026",
+        "Can the lessons of 1929 help us avert another economic crisis?",
+        "Federal THC ban is a buzzkill for customers and businesses"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says",
+        "Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
+        "Zelenskyy says Russia is boosting its forces near Poland and Lithuania"
+      ]
+    }
+  ]
+}
