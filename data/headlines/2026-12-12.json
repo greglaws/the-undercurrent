@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-12",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.",
+        "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
+        "Abortion Rights Supporters See Fresh Opportunities After Midterms"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Lutnick’s bid to blame Bessent on Nvidia faces hurdles",
+        "Trump isn’t encouraging Republicans’ spending bill slowdown",
+        "Gillibrand is going places — but even she doesn’t know where yet"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "News Quiz for Dec. 12, 2026",
+        "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
+        "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Nicky Hilton's lobster salad makes Americans hungry. Now they want to eat the rich",
+        "The flu is sickening, and killing, Californians earlier this year. Here's what you can do",
+        "Pasadena police will use AI to audit body-cam footage after officer-on-officer 'horseplay' shooting"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+        "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+        "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Guggenheim Abu Dhabi opens its doors after a nearly two-decade wait",
+        "El Ni&ntilde;o remains dangerous, but meteorologists are divided on whether it's strongest on record",
+        "From picking a tree to wrapping gifts sustainably, experts share tips for greener holidays"
+      ]
+    }
+  ]
+}
