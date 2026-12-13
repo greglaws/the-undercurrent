@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-13",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+        "After Milwaukee Shooting, Mosques Grapple With How to Protect Worshipers",
+        "14 Numbers That Tell the Story of the 2026 Midterm Elections"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Who's afraid of the big bad labs?",
+        "The new terms for data-center investments",
+        "How AI can fix, not only expose, software weaknesses"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "One Company Has Cracked the Code to Selling Luxury Online",
+        "‘Dunesday’ Is Coming and Movie Theaters Are Preparing for an Invasion",
+        "Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "St. John Bosco routs De La Salle, wins CIF Open Division state title",
+        "Long Beach Poly knocks out Del Oro, wins first state crown since 1919",
+        "Ethel Caterham, the world's oldest person, dies at 117. The title passes to an American"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
+        "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+        "He went to buy a couch; that's when he found out he could be sent back to prison"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "WATCH: 'The era of globalism is over,' Vance tells business leaders in Florida ahead of G20 summit",
+        "12 Republican-led states press ahead with Medicaid work rules despite the option for delay",
+        "Canada and India reach free trade deal as Modi echoes Carney's Davos message"
+      ]
+    }
+  ]
+}
