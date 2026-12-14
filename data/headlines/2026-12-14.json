@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "A.O.C. Isn’t Running for President. Which Progressive Should Instead?",
+        "China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade",
+        "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "White House proceeds with Fed hearing",
+        "Nigeria is stepping up as a reliable partner for the US",
+        "Republicans face hectic final days in power"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Puma’s Shares Plunge After Profit Warning",
+        "Meta, Microsoft Suffer Outages Across Services",
+        "Oil Nudges Higher After Friday’s Losses Amid Surplus Prospects, Gulf Risks"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "'Avengers: Doomsday' prepping? Everything to know about the cast, backstory and required viewing",
+        "As California weighs an artificial stone ban, one worker awaited a lung transplant",
+        "Trent Perry's 31 points power No. 12 UCLA to victory at Washington"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Meat grown from animal cells is showing up on menus. What is it?",
+        "Morning News Brief",
+        "Earthquake in China kills at least 62 as rescuers search in freezing temperatures"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for U.S.-China relations",
+        "Former Canadian Prime Minister Paul Martin dies at 88",
+        "New law bans Japanese princess from becoming empress. Her fans are protesting"
+      ]
+    }
+  ]
+}
