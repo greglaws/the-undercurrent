@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-15",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+        "How to End Hamas’s Rule in Gaza",
+        "At Least 3 Injured in Plane Collision at J.F.K."
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "New bill would require Trump administration to disclose trade blacklist debates",
+        "Paul vs. Moreno: A personal tangle over Chinese cars",
+        "Lutnick heads to the Hill as the anti-Huang"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Books Became His Mentors. As CEO, He Still Turns to One Author",
+        "The 12 Hours of Terror on a Tanker Struck in the Strait of Hormuz",
+        "Two Planes Collide on Taxiway at JFK Airport"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Dave Keuning says wife broke both feet in leap from window to protect infant during break-in",
+        "Amid uproar, John Leguizamo swears he did not throw real puppies off cliff in 'Odyssey'",
+        "ICE officers testify Bay Area detentions were greenlighted with heart emoji, not arrest order"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+        "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+        "How Indiana businesses got Republicans and Democrats to tackle hospital prices"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda",
+        "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
+        "Israel launches Oct. 7 inquiry after years of Netanyahu resistance"
+      ]
+    }
+  ]
+}
