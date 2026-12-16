@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Howard Lutnick Failed the Country. He Should Answer These Five Questions.",
+        "Mitch McConnell Ruined the Senate He Adored",
+        "Stolen Nvidia Chips Worth $200 Million Are Recovered in California"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Americans increasingly favor government-run healthcare, poll finds",
+        "Trump administration mum on moving chip oversight",
+        "Leading progressive Democrat wants to make AI money toxic"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "The Lesson a New CEO Learned Fending Off a Takeover Bid",
+        "What Turns Americans Into Entrepreneurs",
+        "Volkswagen Pay Talks Fail, Increasing Risk of Strikes in January"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority in final days",
+        "L.A.’s beloved Last Bookstore says it’s running out of money, asks for help to avoid closure",
+        "‘The Hunt for Gollum’ first trailer breakdown: Gandalf the Grey returns"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+        "Morning news brief",
+        "Russia and Ukraine say they've exchanged 500 prisoners from each side"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "What a new food insecurity survey found months after USDA halted its annual hunger report",
+        "WATCH: Rubio says his chat with Russian Foreign Minister Lavrov was 'mostly casual and social'",
+        "Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules"
+      ]
+    }
+  ]
+}
