@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-17",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+        "Josh Hawley: We Got a Lot Wrong This Year. Republicans Need to Admit It.",
+        "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Movement to draft Rubio grows among Republicans",
+        "White House tells Lutnick to control ‘chaos’",
+        "Trump administration says it can still pursue layoffs after settlement over DOGE cuts"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Ugly Fights, Thin Skin—Bob Iger’s ‘Emotionally Charged’ Leadership",
+        "Global M&A Value Surges to $5.6 Trillion in 2026, Driven by AI Megadeals",
+        "Oil Extends Gains as Middle East Shipping Risks Threaten Resilient Gulf Flows"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Orange County's long-delayed, much-maligned rail line set to open. Will anyone ride it?",
+        "Trump vetoes Epstein files bill, rejecting bipartisan demands for more transparency",
+        "One big beautiful disaster: Trump's HR-1 bill will leave Inland Empire at risk and uninsured"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+        "'Walking soccer' keeps athletes on the field into old age",
+        "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Minnesota charges against agent in Pretti killing set up state-federal legal battle",
+        "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
+        "Trump signals openness to AI cooperation with China after dinner with Xi"
+      ]
+    }
+  ]
+}
