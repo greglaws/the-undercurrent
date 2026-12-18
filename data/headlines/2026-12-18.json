@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-18",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+        "‘How Do We Get the Money Back?’ Inside the Quiet Planning to Hold Trump Accountable.",
+        "Nice Sweater. Horrifying Backstory."
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Trump hosts South Korea’s Lee in Palm Beach",
+        "Why Trump’s GAO pick was left behind",
+        "Fate of export control bills unclear after NDAA failure"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+        "He Has 50 Vans, 100 Drivers and One Giant Headache Over Mamdani’s Amazon Bill",
+        "Akzo Nobel Narrows in on Private Equity for Unit Sale"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Nine died in California’s deadliest avalanche. Questions grow about fateful trek",
+        "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case",
+        "How the ‘Avengers: Doomsday’ post-credits scene sets up ‘Avengers: Secret Wars’"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
+        "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+        "As data centers boom in Brazil, some Brazilians worry about climate impacts"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Australian antisemitism inquiry finds no intelligence failures before Bondi Beach shooting",
+        "Turning Point USA convenes AmericaFest as it confronts a post-Trump Republican Party",
+        "Congress pushes back against Trump, overriding his Epstein files veto"
+      ]
+    }
+  ]
+}
