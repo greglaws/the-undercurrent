@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Andrew Garfield Feels It All. Including in This Interview.",
+        "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
+        "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept."
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Even the smallest data centers are girding for a fight",
+        "Kodiak AI launches first driverless truck with Ikea",
+        "Husted weighs another Senate bid against Brown"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers",
+        "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
+        "Will These Glasses Help Amazon Deliver Your Packages Faster?"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "SoCal police officer tracked his ex with Flock cameras for two years, prosecutors say",
+        "FAA lifts partial ground stop at LAX after reported radar issue",
+        "Luka Doncic and Austin Reaves shine as Lakers sweep two-game Timberwolves test"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+        "House ethics panel refers Rep. Cory Mills for criminal investigation"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Somali refugees without permanent residence can be deported, Rubio determines",
+        "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+        "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice"
+      ]
+    }
+  ]
+}
