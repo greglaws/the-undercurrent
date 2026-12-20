@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-20",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+        "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+        "How Can A.I. Be Moving So Fast and Changing So Little?"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "The silver-lining lending playbook",
+        "DC needs a playbook for frontier AI lab financial distress",
+        "2027 is the year the can-kicking will stop"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "America Is Obsessed With Protein. These Charts Show Meatpackers Are Missing Out.",
+        "Nike’s Comeback Remains a Shot in the Dark",
+        "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "JuJu Watkins and No. 4 USC prevail over No. 5 Notre Dame in duel of title contenders",
+        "The cookbooks we loved in 2026",
+        "Rebuilt UCLA can't keep pace with No. 1 South Carolina in national title rematch"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "What to know about Trump Accounts — and its $1,000 gift",
+        "4 million Americans have no vote in Congress. Who represents them?",
+        "Congress approves sweeping overhaul of college sports, sending it to Trump"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
+        "Ecuador searches for the missing after heavy rains turbocharged by El Ni&ntilde;o unleash deadly flooding",
+        "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix"
+      ]
+    }
+  ]
+}
