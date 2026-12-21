@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-21",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices",
+        "What We Know About Iran’s Military Budget",
+        "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Africa’s war-powered solar breakthrough",
+        "We'll probably get 2027 wrong, too",
+        "Gaming industry vs. prediction market clash hits House floor"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "AI, M&A, the Economy: What More Than 400 CEOs Expect in 2027",
+        "Nvidia Supercharged Southeast Asia Sales Through Firms Tied to China",
+        "The Biggest Celebrity Divas Are Corporate Mascots"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Motorcyclist killed in collision with Metro train in downtown L.A.",
+        "JuJu Watkins' clutch three-pointer helps rescue No. 4 USC in win over No. 16 Duke",
+        "Frankie Valli, the New Jersey street kid who carried the Four Seasons to fame, dies"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "How Trump administration visa policy has led to a new wave of family separations",
+        "'Monumental' midterm leaves lessons, questions heading into presidential election",
+        "Struggling Americans turn to 'buy now, pay later' loans for groceries"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Why is Christmas celebrated on Dec. 25?",
+        "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
+        "Water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand"
+      ]
+    }
+  ]
+}
