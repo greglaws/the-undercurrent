@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-22",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’",
+        "Why I’m Not an A.I. Doomer",
+        "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Ernst’s final mission: Replace Hegseth with Sullivan",
+        "Eisenkot heads to high-stakes Trump meeting",
+        "More new White House hires expected as Miller settles in"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "The Near-Term Threat That’s Moved From Plausible to Probable",
+        "America’s Adversaries Are Building an Economy Beyond U.S. Reach",
+        "P&G Is Watching Store Shelves to Keep Products in Stock"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "As firefighter deaths rise, Yosemite blaze raises questions about new federal policy",
+        "2 violent daytime attacks within hours in West Hollywood spur outcry, call for more patrols",
+        "Luka Doncic and Lakers edge Pacers in a thriller for their fifth straight win"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+        "2028's presidential swing states could be larger after Democrats won big this year",
+        "Morning news brief"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Parenting influencer Ruby Franke, convicted of child abuse in Utah, not granted parole",
+        "'Looksmaxxing' streamer Clavicular pleads not guilty to rape of 17-year-old",
+        "Taxpayer-funded scholarships have been a saving grace for Catholic schools in decline"
+      ]
+    }
+  ]
+}
