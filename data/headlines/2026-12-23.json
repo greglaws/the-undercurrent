@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status",
+        "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+        "Regrets, Republicans Have a Few"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "General Catalyst held talks with Qataris on investment, Doha office",
+        "‘Our job is to say yes’: Democrats prepare to splinter Trump’s party with populism",
+        "Trump officials debate military action ahead of new Congress"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "A Fire Brought GoFundMe’s CEO Closer to His Customers",
+        "Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran",
+        "They’re Inexperienced and Overwhelmed—and Administering Therapy to Autistic Kids"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?",
+        "Clint Eastwood’s complicated, colorful political history in California",
+        "Quarterback Nico Iamaleava to return to UCLA next season"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Trump upended education in America. What can a new Congress do about it?",
+        "Before patients can get psychedelics, the DEA has to relax its regulations",
+        "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Clint Eastwood, 'Dirty Harry' actor and Oscar-winning director of 'Unforgiven,' has died at 96",
+        "What's at stake as Israel's Eisenkot meets with Trump",
+        "News Wrap: Winter weather and storms make travel treacherous"
+      ]
+    }
+  ]
+}
