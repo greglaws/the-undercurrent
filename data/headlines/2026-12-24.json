@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-24",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+        "More Storms Set to Bring Rain and Snow to Washington, Oregon and California",
+        "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Democrats’ 2027 healthcare fight",
+        "Cyberattacks threaten Bangladesh's digital finance boom",
+        "Republican senator pushes trade carveout designed to sway Trump on chip controls"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks",
+        "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+        "Energy & Utilities Roundup: Market Talk"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Veterinarian says Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
+        "Pair of hikers plummet 200 feet on SoCal's highest mountain; 20-year-old is killed",
+        "California’s population is shrinking again. It's more serious than an ‘exodus’ to other states"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+        "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
+        "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Russia bombards Ukraine ahead of Christmas ceasefire",
+        "News Wrap: Pakistan launches deadly airstrikes on Afghanistan",
+        "The security challenges of Trump's 23-day stay at Mar-a-Lago"
+      ]
+    }
+  ]
+}
