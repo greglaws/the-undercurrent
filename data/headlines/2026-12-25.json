@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-25",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "For Pilot Who Fled to Russia, a Life of Puzzling Turns",
+        "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+        "Clint Eastwood Was the Original Embattled White Man"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Holiday parties are on the decline in the US",
+        "OpenAI says its model helped solve another major math problem",
+        "Mental health of young people is improving"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Energy & Utilities Roundup: Market Talk",
+        "Opinion | America’s Quiet Capitalist Boom",
+        "Winds and Rain Throw a Wrench in Holiday Travel"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Driver of Tesla that fatally struck CHP officer was drunk, prosecutors say",
+        "Bird flu threat: L.A. county issues health order as new cases are tied to live poultry markets",
+        "Man accused of breaking into swank Laguna Beach hotels and racking up fraudulent charges"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "How 'love thy neighbor' became a political rallying cry",
+        "Morning news brief",
+        "California encourages Colorado River states to follow its lead"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
+        "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+        "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates"
+      ]
+    }
+  ]
+}
