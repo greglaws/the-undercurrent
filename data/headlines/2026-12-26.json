@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+        "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
+        "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Weight loss drugs reshape Christmas dining",
+        "Credit rating upgrades brighten prospects for several African countries",
+        "Trump says he is weighing military action against Cuba"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Why the Year Ahead in Cars Looks Stranger Than You Think",
+        "Corporate America Keeps Raising Prices—and Customers Are Paying",
+        "Silicon Valley’s ‘Willy Wonka’ Helps Tech Founders Escape AI Angst"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Sean McVay takes blame for controversial play in Rams' crushing loss to Seahawks",
+        "Bronny James Jr. gets historic one-on-one win over LeBron in Lakers' loss to 76ers",
+        "LeBron wanted to be more appreciated in L.A. Luka Doncic is showing how you earn it"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Ahead of 2028, Vance navigates the VP trap",
+        "How one family went from auto shop owners to environmental campaigners",
+        "Russia hits Kyiv with missiles after Christmas truce ends"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
+        "West Bank Christians celebrate Christmas amid attacks on homes and churches",
+        "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027"
+      ]
+    }
+  ]
+}
