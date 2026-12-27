@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-27",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+        "How Ukraine Is Fighting Russia Around the World",
+        "Have We Been Thinking About Dementia Care All Wrong?"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Weight loss drugs reshape Christmas dining",
+        "Credit rating upgrades brighten prospects for several African countries",
+        "Trump says he is weighing military action against Cuba"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
+        "Corporate America’s Pricing Habits Pose a Challenge for the Fed"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Hit-and-run driver kills 2, injures 1, in South Los Angeles, firefighters say",
+        "San Clemente priest arrested on suspicion of attempting to meet a minor for sex",
+        "Suspect in custody following fatal shooting in Orange County"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+        "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+        "The president is now in charge of picking the head of the Copyright Office"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Kwanzaa marks 60 years as Detroit, New York and other cities host public celebrations",
+        "In recent immigration surge, AP data shows dramatic shift of more women and kids",
+        "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months"
+      ]
+    }
+  ]
+}
