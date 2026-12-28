@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-28",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "What to Know About the U.S. Military Strike on Cuba",
+        "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+        "$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "US strikes Cuba",
+        "What media industry leaders got wrong in 2026",
+        "Cuban regime ‘shaky,’ White House says"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+        "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
+        "Opinion | A Judicial Power Grab Threatens Companies Everywhere"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "A series of powerful El Niño-fueled storms target California: ‘We are really in for it’",
+        "Nvidia chips are the new prize for cargo thieves in Southern California: 'It's an epidemic'",
+        "Trump says U.S. has launched strikes on Cuba’s drone and missile program"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Remembering the actors, writers and artists we lost in 2026",
+        "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+        "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "A timeline of U.S.-Cuba tensions from revolution to Trump's energy blockade",
+        "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+        "Trump says he won't sign AI chips export control bill but it will become law without him"
+      ]
+    }
+  ]
+}
