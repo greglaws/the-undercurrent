@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "California Storms Bring Heavy Rain, Snow and Winds This Week",
+        "She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.",
+        "Havana Was Once Full of Life. It Can Be Again."
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Trump's goal remains “free Cuba” after “precision” strike",
+        "Attack on Cuba divides US allies",
+        "Trump signals open-ended action on Cuba"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
+        "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
+        "AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "After federal film tax credit stalls, Schiff vows to try again in 2027",
+        "Wife of Mexican soccer star Julián Quiñones, Ana Gabriela Amato, dies",
+        "Wrestling, fake facts and an egg-laying Santa. The Onion Holiday Bowl makes sports fun again"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+        "In Memoriam 2026: The Musicians We Lost",
+        "What the first Muslim U.S. senator will mean to these American Muslims"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Trump defends Cuba strikes, but critics question evidence of weapons threat",
+        "Cuba experts weigh in on U.S. strikes and island's future",
+        "News Wrap: Powerful nor'easter batters East Coast"
+      ]
+    }
+  ]
+}
