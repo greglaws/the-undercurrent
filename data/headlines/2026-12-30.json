@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-30",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "In a Ceaselessly Stormy Week, California Enters Its Messiest Stretch Yet",
+        "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+        "How Megaspeed Became a Conduit for Nvidia Chips to China"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Airlines look to beef up members' lounges as competition heats up",
+        "Chinese regulators mandate buttons in cars",
+        "Google says some Gemini code stolen"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "America’s Car Dealers Have Finally Run Into a Negotiator They Can’t Wear Down",
+        "Reckitt Benckiser to Pay Up to $425 Million to Settle Baby-Formula Lawsuits",
+        "SK Hynix to Buy About $7 Billion of Equipment From ASML"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "2026. Put on your flak jackets and let's recap",
+        "Storm slams northern part of state as SoCal forecast becomes more dire",
+        "Luka Doncic scores 40 for 11th time this season in Lakers' victory over Rockets"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Five moments that defined the U.S.-Cuba relationship",
+        "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+        "2026 was a roller-coaster year for fuel prices. What's next for 2027?"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
+        "Experts assess fallout and stakes of U.S. strikes on Cuba",
+        "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal"
+      ]
+    }
+  ]
+}
