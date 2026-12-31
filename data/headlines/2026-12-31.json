@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-31",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
+        "The Surprising Reason the World Escaped an Economic Crisis This Year",
+        "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "German grid faces threats ‘every day’",
+        "SpaceX accused of training AI model on Anthropic's Claude",
+        "Pentagon warns Chinese military buildup increases risk of Taiwan conflict"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Oil Prices Rise Over 5% as Trump Weighs Iran Strikes",
+        "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
+        "What Happens When Executives Say What They Really Think About Their Customers"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "How digging by a blogger triggered a criminal probe of Ventura County school officials",
+        "Magnitude 3.2 earthquake strikes in the ocean off El Segundo",
+        "Sienna Betts leads No. 14 UCLA to dominant victory over Northwestern"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+        "4 tiny tweaks to help you get back into an old hobby",
+        "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+        "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
+        "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says"
+      ]
+    }
+  ]
+}
