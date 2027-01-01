@@ -1,0 +1,53 @@
+{
+  "date": "2027-01-01",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
+        "New Year’s 2027: Celebrations Around the World",
+        "Louie Pérez, Co-Founder of Los Lobos, Dies at 73"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "AI labs hire outside safety auditors under White House accord",
+        "Oil surges on renewed Iran risks",
+        "US intel issues encryption warning"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "Forget Humanoids. The Real Robot Revolution Is 52 Tons of Construction Muscle.",
+        "They Got Hooked on Farming in Videogames. Now They’re Trying to Do It for Real.",
+        "How the Global Economy Powered Right Through a Historic Oil Shock"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Louie Pérez, Los Lobos co-founder who helped bring East L.A. roots rock to the world, dies at 73",
+        "Alicia Keys will host February's Grammy Awards",
+        "Luka Doncic, Austin Reaves and Carson Cooper power Lakers to win over Pelicans"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+        "New year, new chapter",
+        "Morning news brief"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+        "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
+        "Exercising to your own playlist is sound advice, research shows. Here's what works best"
+      ]
+    }
+  ]
+}
