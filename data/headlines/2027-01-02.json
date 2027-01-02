@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "sources": [
+    {
+      "source": "The New York Times",
+      "headlines": [
+        "Trump Tried to Limit Voting by Mail. Voters Did Not Seem to Care.",
+        "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
+        "Key Democrats of the New Congress: Chuck Schumer, Elizabeth Warren and More"
+      ]
+    },
+    {
+      "source": "Semafor",
+      "headlines": [
+        "Trump strikes Iran before Democratic takeover"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "headlines": [
+        "News Quiz for January 2, 2027",
+        "See How Hollywood’s Box Office Came Roaring Back",
+        "AI Companies Face Backlash Over Mishandling of User Data"
+      ]
+    },
+    {
+      "source": "Los Angeles Times",
+      "headlines": [
+        "Plane slides down Florida runway on its nose, echoing the same jet's 2005 landing at LAX",
+        "Stewart Brand, visionary futurist whose 'Whole Earth Catalog' inspired a generation, dies",
+        "Tesla set to end two-year sales slump as Model Y drives deliveries"
+      ]
+    },
+    {
+      "source": "NPR News",
+      "headlines": [
+        "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+        "What to do if you're having trouble getting your estrogen patch",
+        "Cuba shows strike damage as U.S. intelligence offers cautious assessment"
+      ]
+    },
+    {
+      "source": "PBS NewsHour",
+      "headlines": [
+        "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
+        "Live updates: U.S., Israel launch new strikes against Iran",
+        "New U.S. and Israeli strikes on Iran put regional allies on edge"
+      ]
+    }
+  ]
+}
